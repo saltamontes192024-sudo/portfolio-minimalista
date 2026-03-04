@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Minimalista — Demo</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#" class="nav-logo">portfolio.</a>
+      <div class="nav-links" id="navLinks">
+        <a href="#trabajo" class="nav-link">Trabajo</a>
+        <a href="#sobre" class="nav-link">Sobre mí</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Menú">
+        <span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="container">
+      <p class="hero-greeting">Hola, soy</p>
+      <h1 class="hero-name">Wildeman Holguin</h1>
+      <p class="hero-role">Desarrollador Frontend que crea interfaces limpias, accesibles y con atención al detalle.</p>
+      <div class="hero-cta">
+        <a href="#trabajo" class="btn-primary">Ver mi trabajo</a>
+        <a href="#contacto" class="btn-secondary">Contacto</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Work Section -->
+  <section class="section" id="trabajo">
+    <div class="container">
+      <h2 class="section-heading">Trabajo seleccionado</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-preview" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+            <span class="project-emoji">🍽️</span>
+          </div>
+          <div class="project-info">
+            <h3>Landing Restaurante</h3>
+            <p>Página responsive con menú interactivo y formulario de reservas</p>
+            <div class="project-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-preview" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+            <span class="project-emoji">📊</span>
+          </div>
+          <div class="project-info">
+            <h3>Dashboard Panel</h3>
+            <p>Panel con tarjetas, gráficas y tabla de datos con modo oscuro</p>
+            <div class="project-tags">
+              <span>HTML</span><span>CSS Grid</span><span>JavaScript</span>
+            </div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-preview" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
+            <span class="project-emoji">🎨</span>
+          </div>
+          <div class="project-info">
+            <h3>Generador de Paletas</h3>
+            <p>Herramienta para crear combinaciones de colores armónicas</p>
+            <div class="project-tags">
+              <span>JavaScript</span><span>CSS</span><span>Color Theory</span>
+            </div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-preview" style="background: linear-gradient(135deg, #43e97b, #38f9d7);">
+            <span class="project-emoji">✅</span>
+          </div>
+          <div class="project-info">
+            <h3>Task Manager</h3>
+            <p>App de tareas con drag & drop, filtros y almacenamiento local</p>
+            <div class="project-tags">
+              <span>React</span><span>LocalStorage</span><span>CSS</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section section-alt" id="sobre">
+    <div class="container about-grid">
+      <div class="about-text">
+        <h2 class="section-heading">Sobre mí</h2>
+        <p>Soy un desarrollador frontend apasionado por crear experiencias web que combinan diseño y funcionalidad. Me enfoco en escribir código limpio, accesible y fácil de mantener.</p>
+        <p>Cuando no estoy programando, disfruto del skateboarding, la música y explorar nuevas tecnologías.</p>
+        <div class="skills-list">
+          <span class="skill-tag">HTML5</span>
+          <span class="skill-tag">CSS3</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">React</span>
+          <span class="skill-tag">Git</span>
+          <span class="skill-tag">Responsive Design</span>
+          <span class="skill-tag">Accesibilidad</span>
+          <span class="skill-tag">Figma</span>
+        </div>
+      </div>
+      <div class="about-visual">
+        <div class="about-shape"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contacto">
+    <div class="container contact-content">
+      <h2 class="section-heading">Hablemos</h2>
+      <p class="contact-text">¿Tienes un proyecto en mente o quieres colaborar? Me encantaría saber de ti.</p>
+      <div class="contact-links">
+        <a href="mailto:saltamontes192024@gmail.com" class="contact-link">
+          <span class="contact-icon">✉️</span>
+          <span>Email</span>
+        </a>
+        <a href="https://github.com/saltamontes192024-sudo" class="contact-link">
+          <span class="contact-icon">💻</span>
+          <span>GitHub</span>
+        </a>
+        <a href="https://www.linkedin.com/in/uildeman-holguin-cardozo-80130337b/" class="contact-link">
+          <span class="contact-icon">💼</span>
+          <span>LinkedIn</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>Diseñado y desarrollado por <strong>Wildeman Holguin</strong> &copy; 2026</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
